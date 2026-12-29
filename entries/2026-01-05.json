@@ -1,0 +1,21 @@
+[
+  {
+    "title": "Sample: how a canal lock works",
+    "url": "https://example.com/canal-lock",
+    "source": "Example Engineering",
+    "topic": "Civil engineering",
+    "format": "article",
+    "minutes": 8,
+    "published": "Jan 4, 2026",
+    "description": "A made-up entry that shows the format. Two to four plain sentences go here, saying what the piece explains and why it is worth opening."
+  },
+  {
+    "title": "Sample: a database index from scratch",
+    "url": "https://example.com/database-index",
+    "source": "Example Software Blog",
+    "topic": "Databases",
+    "format": "article",
+    "minutes": 14,
+    "description": "Another made-up entry. It has no published date, which is fine for a piece that does not age."
+  }
+]

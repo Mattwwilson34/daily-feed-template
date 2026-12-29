@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "daily-feed",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-24",
+  "workers_dev": true,
+  "preview_urls": false,
+  "build": { "command": "node scripts/build-entries.ts" },
+  // Every request goes through the Worker, so no file is served without its login check.
+  "assets": { "directory": "public", "binding": "ASSETS", "run_worker_first": true },
+  // Who may open the page, and the Cloudflare Access app that signs them in. None of these is secret. Replace all three, and database_id.
+  "vars": {
+    "OWNER_EMAIL": "you@example.com",
+    "ACCESS_TEAM_URL": "https://your-team.cloudflareaccess.com",
+    "ACCESS_AUD": "your-access-application-audience-tag"
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "daily-feed", "database_id": "00000000-0000-0000-0000-000000000000" }
+  ],
+  "observability": { "enabled": true }
+}

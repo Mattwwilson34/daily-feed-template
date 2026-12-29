@@ -1,17 +1,17 @@
 [
   {
-    "title": "Sample: testing a coding agent",
-    "url": "https://example.com/testing-an-agent",
+    "title": "Sample: how a rocket engine is cooled",
+    "url": "https://example.com/engine-cooling",
     "source": "Avery Example",
     "authors": [
       "Avery Example"
     ],
-    "interest": "sells a testing tool",
-    "topic": "Agent testing",
+    "interest": "works for a rocket company",
+    "topic": "Rocket engines",
     "format": "article",
     "minutes": 11,
     "published": "Jan 3, 2026",
     "description": "A made-up entry in the second feed. It has the same fields as a daily entry, plus the author's name and some context.",
-    "context": "The author sells a testing tool, so read the comparison with that in mind."
+    "context": "The author works for a rocket company, so read the comparison with that in mind."
   }
 ]

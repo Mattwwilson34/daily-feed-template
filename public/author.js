@@ -2,8 +2,6 @@
 
 import { button, element, newTabLink } from "./dom.js";
 
-const NOTHING_FOUND = { "not found": "No example found yet", "no writing to check": "No writing to check" };
-
 const capitalize = (text) => text.charAt(0).toUpperCase() + text.slice(1);
 const siteName = (url) => new URL(url).hostname.replace(/^www\./, "");
 
@@ -19,32 +17,15 @@ function facts(rows) {
   return list;
 }
 
-function tie(author) {
-  const label = element("strong", { textContent: capitalize(author.tie) });
-  const parts = [label, author.tieEvidence ? `. ${author.tieEvidence}` : "."];
-  for (const url of author.tieSources) parts.push(" ", newTabLink(url, siteName(url)));
-  if (author.tie === "none found") {
-    parts.push(element("span", { className: "checked", textContent: `Checked: ${author.tieChecked}.` }));
-  }
-  return parts;
-}
-
 function record(author) {
-  const camp = capitalize(author.camp) + (author.campNote ? `. ${author.campNote}.` : "");
-  const onRecord = [
-    ["Interests", author.interests],
-    ["Effective altruism", ...tie(author)],
-  ];
+  const onRecord = [["Interests", author.interests]];
   if (author.site) onRecord.push(["Site", newTabLink(author.site, siteName(author.site))]);
   return [
     section("On record", facts(onRecord)),
     section(
       "Our reading",
       facts([
-        ["Camp", camp],
-        ["Leaning", capitalize(author.leaning)],
         ["Experience", author.experience],
-        ["Owns mistakes", NOTHING_FOUND[author.mistakes] ?? capitalize(author.mistakes)],
         ["Access", capitalize(author.access)],
       ]),
     ),

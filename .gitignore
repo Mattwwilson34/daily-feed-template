@@ -3,5 +3,5 @@ node_modules/
 .dev.vars
 worker-configuration.d.ts
 public/entries.json
-public/ai-entries.json
+public/space-entries.json
 public/authors.json

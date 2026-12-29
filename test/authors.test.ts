@@ -7,5 +7,5 @@ test("an entry whose author is not in the database is refused", () => {
 
   const { problems } = findAuthors(days, [], []);
 
-  assert.deepEqual(problems, ["ai-entries/2026-12-26 entry 1: Ada Lovelase is not in database/candidates.csv"]);
+  assert.deepEqual(problems, ["space-entries/2026-12-26 entry 1: Ada Lovelase is not in database/authors.csv"]);
 });

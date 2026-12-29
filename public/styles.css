@@ -337,12 +337,6 @@ summary {
   cursor: pointer;
 }
 
-.checked {
-  display: block;
-  color: var(--dim);
-  font-size: 13px;
-}
-
 [hidden] {
   display: none !important;
 }

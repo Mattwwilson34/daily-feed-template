@@ -12,7 +12,7 @@ const NOTE_DELAY_MS = 600;
 
 const feeds = [
   { name: "Daily", path: "/entries.json", entries: [], days: [] },
-  { name: "AI", path: "/ai-entries.json", entries: [], days: [] },
+  { name: "Space", path: "/space-entries.json", entries: [], days: [] },
 ];
 
 let currentFeed = feeds[0];
@@ -68,7 +68,7 @@ function createSaver(url, showFailure) {
   };
 }
 
-/** AI entries name their authors, who can be tapped. Daily entries only have a line of text. */
+/** Space entries name their authors, who can be tapped. Daily entries only have a line of text. */
 function source(details) {
   if (!details.authors) return [details.source];
   const names = details.authors.flatMap((name, index) => [

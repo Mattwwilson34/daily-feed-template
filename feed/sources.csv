@@ -1,0 +1,6 @@
+name,topic,site,feed,notes
+Cloudflare Blog,Software,https://blog.cloudflare.com/,https://blog.cloudflare.com/rss/,"A vendor, so label it"
+Quanta Magazine,Science and math,https://www.quantamagazine.org/,https://api.quantamagazine.org/feed/,Watch for hype in the framing
+Practical Engineering,Engineering,https://practical.engineering/blog,https://practical.engineering/blog?format=rss,Videos with full transcripts
+Wikipedia featured articles,Any,https://en.wikipedia.org/wiki/Wikipedia:Featured_articles,,Never random pages
+Wikipedia vital articles,Any,https://en.wikipedia.org/wiki/Wikipedia:Vital_articles,,Never random pages
